@@ -42,8 +42,8 @@
     "-A--": 1,
     "-ANM": 3
   },
-  "source_sha256": "e5ad09482a4043f63f847bdaa704205c084871948eb30bbbb004157fe0404be5",
-  "analysis_summary_sha256": "56392a15df088fbd54b2c2f1606839022defbf1b8988ea80beed6d5a2dc50fa0",
+  "source_sha256": "438eb3670b99106ec057f3d6616cfd9c97dbd9e83c527b7fe880d83c19bfec5f",
+  "analysis_summary_sha256": "022a7299e00d3da419d7ac90a8814b5781022bf1bad366bd0cadad7391ea707c",
   "items": [
     {
       "slug": "shirobako_tv_2014",
@@ -40448,6 +40448,6 @@
       "row_number": 823
     }
   ],
-  "release_plan_sha256": "e3f0820e886f7c946d34892628411727faeb1e38af978f26c41eb1687e2110d4",
+  "release_plan_sha256": "692199cc91cf5d0f67963a2fd2f440e521ab87eacfdaa3b5dd71e5eeda2aadab",
   "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
 }
