@@ -67,6 +67,15 @@
 }
 
 .kitsu-chart .kitsu-note { margin: 0.45rem 0; color: var(--muted); font-size: 0.82rem; }
+.kitsu-sample-key { display: flex; align-items: center; gap: 0.6rem; padding-left: 0.18rem; }
+.kitsu-sample-symbol {
+  width: 0.64rem;
+  height: 0.64rem;
+  flex: none;
+  border: 2px solid var(--accent-deep);
+  background: var(--surface);
+  transform: rotate(45deg);
+}
 .kitsu-relationships { margin: 0.6rem 0 0; padding: 0.4rem 0.6rem; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
 .kitsu-relationships summary, .kitsu-matches summary { cursor: pointer; font-weight: 600; }
 .kitsu-relationships .kitsu-fields { margin-top: 0.5rem; }
@@ -93,6 +102,12 @@
 .kitsu-plot .kitsu-axis-label { fill: var(--ink); font-size: 12px; font-weight: 600; }
 .kitsu-plot .kitsu-empty { fill: var(--muted); font-size: 13px; }
 .kitsu-plot .kitsu-marker { opacity: 0.62; }
+.kitsu-plot .kitsu-sample-marker {
+  fill: var(--surface);
+  stroke-width: 2;
+  paint-order: stroke fill;
+}
+.kitsu-plot .kitsu-sample-marker.is-selected { stroke: var(--ink); stroke-width: 3; }
 .kitsu-plot .kitsu-ring { fill: var(--surface); stroke-width: 1.6; }
 .kitsu-plot .kitsu-ring.is-selected { stroke: var(--ink); stroke-width: 2.2; }
 .kitsu-plot .kitsu-selected-label {

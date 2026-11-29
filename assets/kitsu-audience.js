@@ -79,11 +79,13 @@
     const tooltip = find("[data-chart-tooltip]");
     const details = find("[data-chart-detail]");
     const workButtons = find("[data-chart-works]");
+    const sampleButtons = find("[data-chart-samples]");
     const zoomIn = find('[data-chart-zoom="in"]');
     const zoomOut = find('[data-chart-zoom="out"]');
     const resetView = find('[data-chart-zoom="reset"]');
     const groups = new Map(data.groups.map((group) => [group.id, group]));
-    const points = data.points.map((point) => {
+    const samples = data.sample_points || [];
+    const points = [...data.points, ...samples].map((point) => {
       const genderN = point.male + point.female;
       return {
         ...point,
@@ -99,6 +101,7 @@
     });
     const byId = new Map(points.map((point) => [point.id, point]));
     const marked = new Set(data.highlighted);
+    find("[data-sample-key]").hidden = sampleButtons.hidden = !samples.length;
     const fullX = Math.max(1, Math.ceil(Math.max(...points.map((point) => point.x))));
     const initialView = { x0: 0, y0: 0, w: fullX, h: 1 };
     let view = initialView;
@@ -124,12 +127,13 @@
     }
 
     const buttons = new Map();
-    for (const id of marked) {
+    for (const id of [...marked, ...samples.map((point) => point.id)]) {
       const point = byId.get(id);
+      const container = point.sample ? sampleButtons : workButtons;
       const button = htmlNode("button", point.title);
       button.type = "button";
       button.addEventListener("click", () => select(point, true));
-      workButtons.append(button);
+      container.append(button);
       buttons.set(id, button);
     }
 
@@ -146,9 +150,21 @@
       if (!selected) return;
       const point = selected;
       const count = (number) => formatNumber.format(number);
+      const category = groups.get(point.basis).label;
+      details.append(htmlNode("strong", point.title));
+      if (point.sample) {
+        const { date, prefix, strata, blocks_per_stratum: blocks, block_size: size } = point.sample;
+        details.append(
+          htmlNode("p", "抽样估计 · " + category + " · 抽样日期 " + date),
+          htmlNode("p", "公开完播样本 " + count(point.public_completions) + " 条 · 性别样本 " +
+            count(point.genderN) + " 人 · 年龄样本 " + count(point.ageN) + " 人"),
+          htmlNode("p", "抽样范围：Kitsu 库条目顺序的前 " + count(prefix) + " 个位置，分 " +
+            count(strata) + " 层，每层随机抽取 " + count(blocks) + " 个区块，每块 " + count(size) + " 个条目。"),
+        );
+      } else {
+        details.append(htmlNode("p", category + " · 公开完播 " + count(point.public_completions) + " 条"));
+      }
       details.append(
-        htmlNode("strong", point.title),
-        htmlNode("p", groups.get(point.basis).label + " · 公开完播 " + count(point.public_completions) + " 条"),
         htmlNode("p", "年龄构成 " + ageComposition(point.x) + " · 30–39 岁 " + count(point.age_30_39) + " 人，20–29 岁 " + count(point.age_20_29) + " 人"),
         htmlNode("p", "男女构成 " + composition(point.y) + " · 男 " + count(point.male) + " 人，女 " + count(point.female) + " 人"),
       );
@@ -287,17 +303,28 @@
       const dots = svgNode("g", { class: "kitsu-markers" });
       visible = matching.filter(inView).map((point) => ({ point, x: px(point.x), y: py(point.y) }));
       for (const { point, x, y } of visible) {
+        if (point.sample) continue;
         const dot = marker(groups.get(point.basis), x, y, zoomed() ? 4 : 3.2, "kitsu-marker");
         dot.dataset.plotId = point.id;
         dots.append(dot);
       }
       for (const { point, x, y } of visible) {
-        if (!marked.has(point.id) && selected?.id !== point.id) continue;
+        if (point.sample || (!marked.has(point.id) && selected?.id !== point.id)) continue;
         const style = groups.get(point.basis);
         dots.append(
           svgNode("circle", { cx: x, cy: y, r: 7, stroke: style.color, class: "kitsu-ring" + (selected?.id === point.id ? " is-selected" : "") }),
           marker(style, x, y, 3.4),
         );
+      }
+      for (const { point, x, y } of visible) {
+        if (!point.sample) continue;
+        const color = groups.get(point.basis).color;
+        const active = selected?.id === point.id;
+        const dot = marker({ shape: "diamond", color }, x, y, active ? 9 : 7,
+          "kitsu-sample-marker" + (active ? " is-selected" : ""));
+        dot.setAttribute("stroke", color);
+        dot.dataset.plotId = point.id;
+        dots.append(dot);
       }
       const selectedMarker = visible.find(({ point }) => point.id === selected?.id);
       if (selectedMarker) {
@@ -316,8 +343,14 @@
       }
       plot.replaceChildren(axes, dots);
       plot.classList.toggle("is-zoomed", zoomed());
-      const label = "匹配 " + formatNumber.format(matching.length) + "／" + formatNumber.format(points.length) + " 个条目" +
-        (zoomed() ? " · 视图内 " + formatNumber.format(visible.length) + " 个" : "");
+      const sampleMatches = matching.filter((point) => point.sample).length;
+      const snapshotMatches = matching.length - sampleMatches;
+      const sampleVisible = visible.filter(({ point }) => point.sample).length;
+      const count = (n) => formatNumber.format(n);
+      const label = "原快照 " + count(snapshotMatches) + "／" + count(data.points.length) +
+        (samples.length ? " · 抽样估计 " + count(sampleMatches) + "／" + count(samples.length) : "") +
+        (zoomed() ? " · 视图内原快照 " + count(visible.length - sampleVisible) + " 个" +
+          (samples.length ? "、抽样估计 " + count(sampleVisible) + " 个" : "") : "");
       if (status.textContent !== label) status.textContent = label;
       zoomIn.disabled = view.w <= fullX / 32 + 1e-8;
       zoomOut.disabled = resetView.disabled = !zoomed();
@@ -336,14 +369,21 @@
       if (!onPlot(position)) return null;
       let distance = 11;
       let result = null;
+      let sampleResult = null;
+      let sampleDistance = 9;
       for (const { point, x, y } of visible) {
+        const diamondDistance = Math.abs(x - position.x) + Math.abs(y - position.y);
+        if (point.sample && diamondDistance < sampleDistance) {
+          sampleResult = point;
+          sampleDistance = diamondDistance;
+        }
         const delta = Math.hypot(x - position.x, y - position.y);
         if (delta < distance) {
           result = point;
           distance = delta;
         }
       }
-      return result;
+      return sampleResult || result;
     }
 
     plot.addEventListener("pointerdown", (event) => {
@@ -367,7 +407,8 @@
       }
       const point = nearest(position);
       tooltip.hidden = !point || event.pointerType === "touch";
-      if (point) tooltip.textContent = point.title + " · 年龄 " + ageComposition(point.x) + " · 男∶女 " + composition(point.y);
+      if (point) tooltip.textContent = point.title + (point.sample ? " · 抽样估计" : "") +
+        " · 年龄 " + ageComposition(point.x) + " · 男∶女 " + composition(point.y);
     });
 
     function endDrag(event) {
