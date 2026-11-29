@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:33:42+00:00",
+  "generated_at": "2026-11-29T11:10:32+00:00",
   "articles": {
     "anime-label-divergence": {
       "snapshot_date": "2026-10-10",
@@ -46,19 +46,19 @@
         "-ANM": 3
       },
       "source": {
-        "sha256": "438eb3670b99106ec057f3d6616cfd9c97dbd9e83c527b7fe880d83c19bfec5f"
+        "sha256": "483f2fdeefc627ae9982b133a525d3f48cba3cc6893f7de991af07adf452c755"
       },
-      "release_plan_sha256": "692199cc91cf5d0f67963a2fd2f440e521ab87eacfdaa3b5dd71e5eeda2aadab",
+      "release_plan_sha256": "0bdcc7766d0c836396ee343240170fe005851ddbe057ebb28c617b3d35f623d2",
       "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5",
       "data_path": "data/articles/anime-label-divergence.json",
       "csv_path": "data/articles/anime-label-divergence.csv",
       "analysis_summary": {
         "path": "assets/yuri_classification_database_patterns/analysis_summary.json",
-        "sha256": "022a7299e00d3da419d7ac90a8814b5781022bf1bad366bd0cadad7391ea707c"
+        "sha256": "391e9b757c77df0e75e3f8c31c79d38ebef8898d415fbb4a4a62f50eb699c9f8"
       },
       "publication_manifest": {
         "path": "publication-manifest.json",
-        "sha256": "9e7a82655aeecd9da5f770fcde904286e993764082a4341b7073e1cd014dd2fa"
+        "sha256": "5139519e1fc92569fe070186aed14ab7923a351d2c3f848a029a42ec2ed68a44"
       },
       "charts": [
         {
