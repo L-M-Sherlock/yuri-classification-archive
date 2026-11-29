@@ -1,15 +1,15 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-29T11:51:37+00:00",
+  "generated_at": "2026-11-29T12:49:58+00:00",
   "site_url": "https://l-m-sherlock.github.io/yuri-classification-archive",
   "item_count": 823,
   "current_release": {
     "selector": "status_complete",
-    "published_at": "2026-11-29T11:51:37+00:00",
+    "published_at": "2026-11-29T12:49:58+00:00",
     "plan_path": "data/release-plan.json",
-    "plan_file_sha256": "99a9136495de5373b35e18dd22d5dc49354fce46151b62580c68c39237f8e23d",
-    "plan_sha256": "8352f4eeb37e6eacc7fb4df790ffc36eccc37e6c47ba4b7fb29a9aebf02ffaae",
-    "previous_head": "bf063183333d29348455c15d8b0db475de370312",
+    "plan_file_sha256": "a2ea9ff45e917b48d1df2c4226cdb0c9aed0e9480618c7598ce59b3b3409e33f",
+    "plan_sha256": "06c7846ac1f59e0d8bbf41aacfcd4a005cbb1ff95a2f1801982668179223f422",
+    "previous_head": "f3b0ca9ba1a8e6dd1e1c794fd43af1e9bbc0cae9",
     "base_slug_count": 823,
     "base_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5",
     "item_count": 823,
@@ -21,7 +21,7 @@
   },
   "database_snapshot": {
     "snapshot_date": "2026-10-10",
-    "source_sha256": "177fd173e9c337e4f6943f14be504518ff57e1c0616b26e1637093a5ffea1d74"
+    "source_sha256": "d3a412488772d63b13b15aa51affd35fb6a4a6de1df8b0d5afaa65399ff56d23"
   },
   "query_semantics": {
     "combination": "and",
