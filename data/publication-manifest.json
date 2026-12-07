@@ -2,10 +2,10 @@
   "schema_version": 2,
   "kind": "yuri_classification_publication_manifest",
   "snapshot_date": "2026-10-10",
-  "generated_at": "2026-12-07T07:47:11.549052+00:00",
+  "generated_at": "2026-12-07T08:26:13.189700+00:00",
   "item_count": 823,
   "row_count": 823,
-  "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+  "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
   "columns": {
     "comparison": [
       "作品名称",
@@ -120,7 +120,7 @@
       "path": "data/yuri_classification_database_comparison.csv",
       "sha256": "0edfd1274977f98f18daf3b3d1ae78c9046d451583c1ed8c17b1355a9e03117f",
       "row_count": 823,
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
       "columns": [
         "作品名称",
         "女女关系层级",
@@ -147,7 +147,7 @@
     },
     "comparison_xlsx": {
       "path": "data/yuri_classification_database_comparison.xlsx",
-      "sha256": "632c7787c7ec97c408b9562661c83bced00cabb7f487eeac57b2a0df14539a4a",
+      "sha256": "6466eb6ba4fae7cc3ac84d07d54b13620c4842352f6c7456201df7eda3bfeaf8",
       "row_count": 823,
       "columns": [
         "作品名称",
@@ -173,21 +173,21 @@
         "MyAnimeList Girls Love 标签"
       ],
       "input_sha256": "0edfd1274977f98f18daf3b3d1ae78c9046d451583c1ed8c17b1355a9e03117f",
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
       "status": "complete",
-      "generated_at": "2026-12-07T07:47:22.498Z"
+      "generated_at": "2026-12-07T08:26:24.260Z"
     },
     "reader_lookup_json": {
       "path": "data/yuri_classification_views.json",
-      "sha256": "ab193a413c8f1ce520f05e96affff705df4831544b5da550ba56c7e7849707cd",
+      "sha256": "378884db8e30a9d3a6e222869c410df57bad79ce8b3e0e3bd60bee044f427331",
       "row_count": 823,
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
     },
     "reader_lookup_csv": {
       "path": "data/yuri_classification_views.csv",
       "sha256": "883ce0b0f74e7779e308779adb0b1863bfdc21727e9d951ebefd429a235c6f83",
       "row_count": 823,
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
       "columns": [
         "作品名称",
         "slug",
@@ -212,7 +212,7 @@
     },
     "reader_lookup_xlsx": {
       "path": "data/yuri_classification_views.xlsx",
-      "sha256": "7ab5eec921a0825e65279f7a441cf113003b6e5da0addb0b38dcd0d1bfc4e5a7",
+      "sha256": "1787717692eb2c74ac6c648aee62764462e3b3ff822d2e2e81f9defaa21eb6ac",
       "row_count": 823,
       "columns": [
         "作品名称",
@@ -235,17 +235,17 @@
         "Bangumi Rank",
         "Bangumi 百合标签比例"
       ],
-      "input_sha256": "ab193a413c8f1ce520f05e96affff705df4831544b5da550ba56c7e7849707cd",
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+      "input_sha256": "378884db8e30a9d3a6e222869c410df57bad79ce8b3e0e3bd60bee044f427331",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
       "status": "complete",
-      "generated_at": "2026-12-07T07:47:51.514Z"
+      "generated_at": "2026-12-07T08:26:53.055Z"
     },
     "analysis_summary": {
       "path": "assets/yuri_classification_database_patterns/analysis_summary.json",
-      "sha256": "d68fa0cb940cf2889316eb83cd2f3cadc6ad8cdf3dde53e417c1857e62e72add",
+      "sha256": "9135d7f566783af668ac5ae9e7ef64d723f4fda3fed2f7929acee2565c58a650",
       "row_count": 823,
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
-      "release_plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
+      "release_plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798",
       "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
     },
     "figures": [
@@ -253,60 +253,60 @@
         "key": "dataset_overview",
         "path": "assets/yuri_classification_database_patterns/00_dataset_overview.png",
         "sha256": "22a5cd520306625b950712826d1e9b83dadbbe925b838bb2041c8350a7036c3a",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "platform_overlap",
         "path": "assets/yuri_classification_database_patterns/01_platform_overlap.png",
         "sha256": "15948a558a74feb388cac201a3957119629044e061fd02feee509a5ef8078935",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "explicitness_gradient",
         "path": "assets/yuri_classification_database_patterns/02_explicitness_gradient.png",
         "sha256": "e650da4ab32baef24363b5852642b144dbab0c915ba08d6e5d5babd9b8d204a2",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "platform_rates",
         "path": "assets/yuri_classification_database_patterns/03_platform_rates_by_explicitness.png",
         "sha256": "ea15cca22c8e4c19e93a3493428d1e836a23daf729684a347f0f379299c62787",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "bangumi_popularity",
         "path": "assets/yuri_classification_database_patterns/04_bangumi_popularity_correction.png",
         "sha256": "72941ca78ea6d01bc33d64bb3d24737f441750ee9447f6bce625264b8aae1d97",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "convergence_and_structure",
         "path": "assets/yuri_classification_database_patterns/05_convergence_and_text_structure.png",
         "sha256": "436cf31b75182eff9b68ff4e827d140ebabd42f4f075a710e4b048385f46e1d2",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       },
       {
         "key": "platform_positive_mainline_explicitness",
         "path": "assets/yuri_classification_database_patterns/06_platform_positive_mainline_explicitness.png",
         "sha256": "1b4b8efc5f7abd3bee426a38d900a64731da6369fe34bb3c878c218f08f93e1d",
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f"
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8"
       }
     ],
     "article_markdown": {
       "sha256": "6e636cfa859ae9cc250a2e7af5059872e274787f475e3c7188a9bdd3ed3dece9",
-      "analysis_summary_sha256": "d68fa0cb940cf2889316eb83cd2f3cadc6ad8cdf3dde53e417c1857e62e72add",
+      "analysis_summary_sha256": "9135d7f566783af668ac5ae9e7ef64d723f4fda3fed2f7929acee2565c58a650",
       "figures_sha256": "890dea00dce82344663754d6a6a2bf438253f65772626c833e48384695ecc700",
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
-      "release_plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b"
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
+      "release_plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798"
     },
     "article_pdf": {
-      "sha256": "5e36d0dcaff17e5652b24202f9187543ee5a47f71d05d7c302c5f641f5e3061d",
+      "sha256": "fae560c5522ce0022e7531fe1a72cbaa0d13b0957918147d6a7b47bcfc9f18e1",
       "row_count": 823,
-      "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
-      "release_plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b",
+      "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
+      "release_plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798",
       "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5",
       "platform_current_sha256": "548e70a64bd673e4d703fa54b0d0a0c4871629e722805ede4fc8b4020db4faf6",
-      "analysis_summary_sha256": "d68fa0cb940cf2889316eb83cd2f3cadc6ad8cdf3dde53e417c1857e62e72add",
+      "analysis_summary_sha256": "9135d7f566783af668ac5ae9e7ef64d723f4fda3fed2f7929acee2565c58a650",
       "figures_sha256": "890dea00dce82344663754d6a6a2bf438253f65772626c833e48384695ecc700",
       "article_sha256": "6e636cfa859ae9cc250a2e7af5059872e274787f475e3c7188a9bdd3ed3dece9",
       "provenance": {
@@ -319,10 +319,10 @@
           "title": "从女女关系到百合类型：四个平台画出不同的百合地图",
           "date": "2026-10-10"
         },
-        "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+        "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
         "release_plan": {
-          "sha256": "da0aa03065329ca6697e4fccf732bd124b8d40b366e573ebaa83b577b9b9685e",
-          "plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b",
+          "sha256": "a82afd945cfe666cf339534bcf547d9216f728b69a8682820ae1af1ede02f07a",
+          "plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798",
           "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
         },
         "platform_current": {
@@ -332,7 +332,7 @@
         },
         "analysis_summary": {
           "path": "assets/yuri_classification_database_patterns/analysis_summary.json",
-          "sha256": "d68fa0cb940cf2889316eb83cd2f3cadc6ad8cdf3dde53e417c1857e62e72add"
+          "sha256": "9135d7f566783af668ac5ae9e7ef64d723f4fda3fed2f7929acee2565c58a650"
         },
         "figures_sha256": "890dea00dce82344663754d6a6a2bf438253f65772626c833e48384695ecc700",
         "article_sha256": "6e636cfa859ae9cc250a2e7af5059872e274787f475e3c7188a9bdd3ed3dece9",
@@ -379,8 +379,8 @@
   "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5",
   "release_plan": {
     "path": "data/release-plan.json",
-    "sha256": "da0aa03065329ca6697e4fccf732bd124b8d40b366e573ebaa83b577b9b9685e",
-    "plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b",
+    "sha256": "a82afd945cfe666cf339534bcf547d9216f728b69a8682820ae1af1ede02f07a",
+    "plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798",
     "target_slug_count": 823,
     "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
   },
@@ -390,7 +390,7 @@
     "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
   },
   "source": {
-    "sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+    "sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
     "row_count": 823,
     "schema_version": 7,
     "classification_schema": 4

@@ -3,7 +3,7 @@
   "kind": "yuri_classification_reader_lookup",
   "classification_schema": 4,
   "snapshot_date": "2026-10-10",
-  "source_sha256": "24ee11ab9e27c07ecacbca21895a9b85a9cb33d76584d38564a3d412fc2bcf7f",
+  "source_sha256": "3dc3fc4e2d381b57fcb42ab86492fe4934b1fcb6061fe2b9fac4d232b15cdbc8",
   "row_count": 823,
   "columns": [
     "作品名称",
@@ -89167,6 +89167,6 @@
       ]
     }
   ],
-  "release_plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b",
+  "release_plan_sha256": "86756b594a53f7fc8dd5c67f285ce71d9f0fe7a0206afeede7a5d99ffe0b6798",
   "target_slugs_sha256": "0c269e0b8fb75fe71dea30e975e1a47bb56bfc0d46dfadbd1d0d5672195ef9d5"
 }
