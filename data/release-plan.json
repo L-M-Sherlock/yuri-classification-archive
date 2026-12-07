@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
   "kind": "public_release_plan",
-  "generated_at": "2026-11-29T12:48:07+00:00",
+  "generated_at": "2026-12-07T07:46:33+00:00",
   "hash_semantics": {
     "source": "sha256_git_lf_v1",
     "artifact": "sha256_bytes_v1"
   },
   "base": {
-    "public_repository_head": "f3b0ca9ba1a8e6dd1e1c794fd43af1e9bbc0cae9",
+    "public_repository_head": "05b6e0d8072c21f293a971e19349ed2b92c4c507",
     "catalog_path": "data/catalog.json",
-    "catalog_sha256": "43a525f0d2e0b59b7a60eb65d5559d6814ba4f3a77cac45d98e3fdc55c443c4d",
+    "catalog_sha256": "59986873e2578cf215d9fe856b6f91a343808347faf18b8a491173eeac3ea49d",
     "slug_count": 823,
     "slugs": [
       "a_channel_nabe_wo_tabeyou_ova_2017",
@@ -6649,5 +6649,5 @@
       "forbid_acquisition_details": true
     }
   },
-  "plan_sha256": "06c7846ac1f59e0d8bbf41aacfcd4a005cbb1ff95a2f1801982668179223f422"
+  "plan_sha256": "1291934c52145ddf404e82b03b5206dbe36cc2cef036a8b487e6f9d9d593565b"
 }

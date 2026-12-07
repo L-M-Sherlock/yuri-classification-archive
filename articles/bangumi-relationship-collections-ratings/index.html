@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="按主线女女恋爱明确度四档，比较 719 部主线动画与 823 部全档案在 Bangumi 的收藏标注总数与原始评分。">
+  <meta name="color-scheme" content="light dark">
+  <meta id="theme-color-light" name="theme-color" media="(prefers-color-scheme: light)" content="#f5f0e8">
+  <meta id="theme-color-dark" name="theme-color" media="(prefers-color-scheme: dark)" content="#1c181c">
+  <script>
+    (() => {
+      document.documentElement.classList.add("js");
+      const storageKey = "yuri-classification-theme";
+      const allowed = new Set(["system", "light", "dark"]);
+      let preference = "system";
+      try {
+        const stored = localStorage.getItem(storageKey);
+        if (allowed.has(stored)) preference = stored;
+      } catch (_error) {
+        preference = "system";
+      }
+      const systemDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
+      const theme = preference === "system"
+        ? (systemDark ? "dark" : "light")
+        : preference;
+      document.documentElement.dataset.theme = theme;
+      document.documentElement.dataset.themePreference = preference;
+      document.documentElement.style.colorScheme = theme;
+      const lightMeta = document.getElementById("theme-color-light");
+      const darkMeta = document.getElementById("theme-color-dark");
+      if (preference === "system") {
+        lightMeta.content = "#f5f0e8";
+        darkMeta.content = "#1c181c";
+      } else {
+        const color = theme === "dark" ? "#1c181c" : "#f5f0e8";
+        lightMeta.content = color;
+        darkMeta.content = color;
+      }
+    })();
+  </script>
+  <link rel="canonical" href="https://l-m-sherlock.github.io/yuri-classification-archive/articles/bangumi-relationship-collections-ratings/">
+  <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="百合作品分类档案">
+  <meta property="og:title" content="女女关系越明确，Bangumi 收藏越多、评分越高吗？｜百合作品分类档案">
+  <meta property="og:description" content="按主线女女恋爱明确度四档，比较 719 部主线动画与 823 部全档案在 Bangumi 的收藏标注总数与原始评分。">
+  <meta property="og:url" content="https://l-m-sherlock.github.io/yuri-classification-archive/articles/bangumi-relationship-collections-ratings/">
+  <meta property="og:image" content="https://l-m-sherlock.github.io/yuri-classification-archive/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <title>女女关系越明确，Bangumi 收藏越多、评分越高吗？｜百合作品分类档案</title>
+  <link rel="stylesheet" href="/yuri-classification-archive/assets/site.css?v=5784c5693c46">
+
+</head>
+<body class="longform-article data-article">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/yuri-classification-archive/">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>百合作品分类档案</strong>
+          <small>按查询拆开标签，按证据保留边界</small>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-navigation"
+      >
+        <span>菜单</span>
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="主导航">
+        <div class="nav-main">
+          <a href="/yuri-classification-archive/">首页</a>
+          <a href="/yuri-classification-archive/table/">总表</a>
+          <a href="/yuri-classification-archive/articles/">专题</a>
+          <a href="/yuri-classification-archive/tools/">工具</a>
+          <a href="/yuri-classification-archive/updates/">更新日志</a>
+          <a href="/yuri-classification-archive/about/">方法与说明</a>
+        </div>
+        <a class="nav-star" href="https://github.com/L-M-Sherlock/yuri-classification-archive" target="_blank" rel="noopener noreferrer">GitHub / Star <span aria-hidden="true">↗</span></a>
+        <a class="nav-feedback" href="https://github.com/L-M-Sherlock/yuri-classification-archive/discussions">反馈</a>
+        <label class="theme-control" for="theme-preference">
+          <span>主题</span>
+          <select id="theme-preference" aria-label="主题偏好">
+            <option value="system">跟随系统</option>
+            <option value="light">浅色</option>
+            <option value="dark">深色</option>
+          </select>
+        </label>
+      </nav>
+    </div>
+  </header>
+  <main id="main-content">
+    <article class="article-page">
+  <header class="article-header">
+    <p class="eyebrow">Bangumi 收藏与评分</p>
+    <h1>女女关系越明确，Bangumi 收藏越多、评分越高吗？</h1>
+    <p class="article-deck">基于 2026 年 8 月 5 日 Bangumi 官方归档，比较主线女女恋爱明确度四档的收藏规模与原始评分。</p>
+    <div class="article-meta" aria-label="数据范围"><span>主样本 719 部 · 全档案 823 部</span><span>Bangumi 归档快照 2026-08-05</span></div>
+  </header>
+  <div class="article-layout">
+    <aside class="article-toc">
+      <p>本页目录</p>
+      <ol><li><a href="#收藏标注总数与原始评分各自衡量什么">收藏标注总数与原始评分各自衡量什么</a></li><li><a href="#为什么主分析先看-719-部主线作品再用-823-部全档案复核">为什么主分析先看 719 部主线作品，再用 823 部全档案复核</a></li><li><a href="#四档未调整分布收藏区间高度咬合明确两档评分中位数略低-030-分">四档未调整分布：收藏区间高度咬合，明确两档评分中位数略低 0.30 分</a></li><li><a href="#调整发行年代与形式后收藏比例跨过-1评分仅留轻微负差">调整发行年代与形式后：收藏比例跨过 1，评分仅留轻微负差</a></li><li><a href="#这些结果应该怎样读不能推出什么">这些结果应该怎样读，不能推出什么</a></li><li><a href="#统计口径与可复算材料">统计口径与可复算材料</a></li></ol>
+    </aside>
+    <div class="article-content">
+      <p>在关于百合动画受众与口碑的讨论里，两种相反的直觉经常同时出现：一种认为把女女恋爱写得越明确，越容易劝退泛二次元观众，因此收藏体量会变小、评分会吃亏；另一种则认为明确恋爱更能聚拢核心观众，反而会在站内数据上占优。</p><p>在<a href="/yuri-classification-archive/articles/anime-label-divergence/">四平台数据库专题</a>中，我们已经看到 Bangumi 原始「百合」标签人数会随作品用户规模放大（等级相关系数 0.664），而改用「百合」标签占五种收藏状态总人数的比例后，这种规模效应大幅减弱（−0.081），且标签比例会随主线女女恋爱明确度明显抬升。换言之，主线恋爱越明确，观众越容易把它标成「百合」。但这还没有回答下一个更直接的问题：<strong>抛开「百合」标签浓度，直接看 Bangumi 的收藏标注总数和原始评分本身，主线女女关系更明确的作品，究竟是更热门还是更冷门、分更高还是更低？</strong></p><p>基于北京时间 2026 年 8 月 5 日留存的 Bangumi 官方归档，对档案中 <strong>719 部女女关系位于主线的动画版本</strong>（463 个独立系列）逐作对齐，并在 <strong>823 部全档案</strong>（550 个独立系列）及其他预设口径下复核，结果拒绝任何一种简单的单边叙事：</p><ul><li><strong>收藏标注总数没有稳定的档位优势，也没有明显的「明确即冷门」惩罚。</strong> 四档的中间 50% 区间大幅重合；未调整时，主线明确欲望与明确交往合并组（95 部、88 个系列）的收藏规模看似略低于主线无女女恋爱组（464 部、297 个系列），但这主要受早期年代与 OVA／特别篇占比更高的结构影响。调整发行年代与形式后，<code>1 + 收藏总数</code> 的几何均值比转为 <strong>1.16×</strong>［95% 区间 <strong>0.84× 至 1.53×</strong>］，对照主线潜在恋爱组为 <strong>1.22×</strong>［<strong>0.85× 至 1.69×</strong>］，在全部复核口径下区间均宽泛跨越 <strong>1.00×</strong>。</li><li><strong>原始评分在主样本中呈现轻微负差，但幅度不大且对对照范围与评分人数门槛敏感。</strong> 主样本四档的评分中位数依次为 <strong>6.80、6.80、6.50、6.50</strong>。调整年代与形式后，明确欲望与明确交往合并组比主线无女女恋爱组低 <strong>0.24 分</strong>［<strong>−0.46 至 −0.02</strong>］，排除 2026 年 10 月按排名新收录的 18 部夏季作品后仍为 <strong>−0.24 分</strong>［<strong>−0.46 至 −0.02</strong>］；但一旦改用 823 部全档案（<strong>−0.19 分</strong>［<strong>−0.41 至 +0.01</strong>］）或把评分门槛提高到至少 100 人打分（<strong>−0.19 分</strong>［<strong>−0.40 至 +0.02</strong>］），95% 区间便跨过零，在至少 50 人打分门槛下上界也已紧贴零线（<strong>−0.21 分</strong>［<strong>−0.42 至 −0.001</strong>］）。合并组对照潜在恋爱组的分差在全部口径下均跨过零。</li><li><strong>同一档位内部的分化远大于档位之间的平均差别。</strong> 无论看收藏人数还是评分，四档内部都同时存在数万人收藏的头部作品与数百人记录的小规模条目，以及跨度超过两分的评分分布。主线明确度可以描述文本关系走到了哪一步，却不能用来替单部作品预测热度或口碑。</li></ul><h2 id="收藏标注总数与原始评分各自衡量什么">收藏标注总数与原始评分各自衡量什么</h2><p>把两项指标放进同一张表之前，先分开它们能证明什么、不能推出什么。</p><ul><li><strong>收藏标注总数</strong><!-- -->是 Bangumi 条目下「想看、看过、在看、搁置、抛弃」五种状态的人数之和。它衡量的是在 Bangumi 留下过关注或观看记录的账户规模，适合观察一部作品在站内有多大的接触面，而不是跨平台总播放量、商业销量或正负面评价。一部引起广泛讨论却评价两极的作品，同样会积累极高的收藏总数；反过来，早期 OVA、冷门剧场短片或小体量网络动画，即使口碑稳定，站内收藏总数也可能只有数百人。</li><li><strong>Bangumi 原始评分</strong><!-- -->采用官方归档记录的条目前台数字分值（10 分制），反映已打分用户在 2026 年 8 月 5 日快照时的综合打分结果。它不等于作品质量，也不同于带有站内权重校正的排名。小规模条目只要有十几名用户集中打高或打低，分值就会明显摆动，因此本文把<strong>评分人数</strong>（1 至 10 分各分档打分人数之和）单独保留，既随四档描述一并列出，也用于评分回归的 50 人和 100 人门槛复核。</li><li><strong>两项指标的留样规则分开处理。</strong> 收藏标注总数本身衡量体量，若按打分人数剔除小规模条目，反而会人为截断分布左尾，因此收藏分析保留全部条目；评分复核则分别检验至少 50 人与至少 100 人打分时的稳定性。</li><li><strong>统一采用逐作等权与同日快照。</strong> 同一企划的电视动画、续季、剧场版、OVA 与网络动画分别计数、逐作等权，避免单部数万人标记的头部作品吞没几百部中小体量作品。全部 823 部档案版本均按精确 Bangumi 条目一一对应到北京时间 2026 年 8 月 5 日的同一份官方归档，全部存在有效正值评分（3.4 至 8.7 分）、正值评分人数（1 至 40,363 人）和正值收藏总数（2 至 75,699 人），无缺失项。</li></ul><h2 id="为什么主分析先看-719-部主线作品再用-823-部全档案复核">为什么主分析先看 719 部主线作品，再用 823 部全档案复核</h2><p>在截至 2026 年 10 月 10 日定稿的 823 部完整档案中，女女关系处于<strong>主线</strong><!-- -->的有 <strong>719 部</strong>（463 个系列），仅处于<strong>重要副线</strong><!-- -->的有 <strong>94 部</strong>，仅处于<strong>局部</strong><!-- -->的有 <strong>10 部</strong>。与<a href="/yuri-classification-archive/articles/anime-label-divergence/">四平台数据库专题</a>一致，本文按每部作品中<strong>已确认且处于主线的女女关系</strong><!-- -->取最高恋爱明确度，划分为四档；副线或局部的恋爱关系不抬高主线档位。</p><p>两种范围的差别完全集中在「主线无女女恋爱」这一组：</p><div class="table-scroll"><table><thead><tr class="header"><th>比较范围</th><th style="text-align: right;">主线无女女恋爱</th><th style="text-align: right;">主线潜在恋爱</th><th style="text-align: right;">主线明确欲望</th><th style="text-align: right;">主线明确交往</th><th style="text-align: right;">合计（作品数／系列数）</th></tr></thead><tbody><tr class="odd"><td>主样本（女女关系处于主线）</td><td style="text-align: right;">464 部／297 系列</td><td style="text-align: right;">160 部／126 系列</td><td style="text-align: right;">77 部／72 系列</td><td style="text-align: right;">18 部／17 系列</td><td style="text-align: right;"><strong>719 部／463 系列</strong></td></tr><tr class="even"><td>全档案（多纳入 104 部非主线作品）</td><td style="text-align: right;">568 部／385 系列</td><td style="text-align: right;">160 部／126 系列</td><td style="text-align: right;">77 部／72 系列</td><td style="text-align: right;">18 部／17 系列</td><td style="text-align: right;"><strong>823 部／550 系列</strong></td></tr></tbody></table></div><p>先以 <strong>719 部</strong><!-- -->为主分析范围，是为了让对照组回答一个干净的问题：<strong>同样以女女关系作为叙事主线时，主线停留在非恋爱（如友情、搭档、共同体、照护或竞争）与主线进入潜在恋爱、明确欲望或明确交往，在收藏规模与评分上是否不同？</strong></p><p>再以 <strong>823 部全档案</strong><!-- -->作对照范围复核，则是为了检查把 104 部女女关系只在重要副线或局部的作品（96 个系列，含<a href="/yuri-classification-archive/works/shirobako_tv_2014/">《白箱》</a>、<a href="/yuri-classification-archive/works/onii_chan_wa_oshimai_tv_2023/">《别当欧尼酱了！》</a>、<a href="/yuri-classification-archive/works/majo_no_tabitabi_tv_2020/">《魔女之旅》</a>、<a href="/yuri-classification-archive/works/nukitashi_the_animation_tv_2025/">《拔作岛》</a>、<a href="/yuri-classification-archive/works/shinsekai_yori_tv_2012/">《来自新世界》</a>等）一并放进「主线无女女恋爱」参照组后，结论会怎样变化。数据显示，这 104 部的收藏中位数为 <strong>4,064</strong>（与主样本相近），但评分中位数仅 <strong>6.50</strong>（低于主样本非恋爱组的 6.80），这正是后文评分复核中差距收窄的直接来源。</p><h2 id="四档未调整分布收藏区间高度咬合明确两档评分中位数略低-030-分">四档未调整分布：收藏区间高度咬合，明确两档评分中位数略低 0.30 分</h2><p>先看主样本 719 部按四档拆开后的未调整分布（逐作等权，报告中位数与第 25 至 75 百分位区间）：</p><div class="table-scroll"><table><thead><tr class="header"><th>主线恋爱明确度</th><th style="text-align: right;">作品数／系列数</th><th style="text-align: right;">收藏总数中位数［四分位区间］</th><th style="text-align: right;">原始评分中位数［四分位区间］</th><th style="text-align: right;">评分均值</th><th style="text-align: right;">评分人数中位数［四分位区间］</th></tr></thead><tbody><tr class="odd"><td>主线无女女恋爱</td><td style="text-align: right;">464／297</td><td style="text-align: right;">3,792［1,771–8,129］</td><td style="text-align: right;">6.80［6.30–7.33］</td><td style="text-align: right;">6.76</td><td style="text-align: right;">1,491［654–3,426］</td></tr><tr class="even"><td>主线潜在恋爱</td><td style="text-align: right;">160／126</td><td style="text-align: right;">4,023［1,662–11,122］</td><td style="text-align: right;">6.80［6.10–7.30］</td><td style="text-align: right;">6.69</td><td style="text-align: right;">1,361［527–4,358］</td></tr><tr class="odd"><td>主线明确欲望</td><td style="text-align: right;">77／72</td><td style="text-align: right;">3,668［1,302–8,213］</td><td style="text-align: right;">6.50［6.00–7.20］</td><td style="text-align: right;">6.53</td><td style="text-align: right;">1,400［405–3,310］</td></tr><tr class="even"><td>主线明确交往*</td><td style="text-align: right;">18／17</td><td style="text-align: right;">5,896［1,989–11,164］</td><td style="text-align: right;">6.50［6.30–6.90］</td><td style="text-align: right;">6.44</td><td style="text-align: right;">2,197［769–5,744］</td></tr><tr class="odd"><td><strong>主样本合计</strong></td><td style="text-align: right;"><strong>719／463</strong></td><td style="text-align: right;"><strong>3,880［1,702–8,632］</strong></td><td style="text-align: right;"><strong>6.80［6.20–7.30］</strong></td><td style="text-align: right;"><strong>6.71</strong></td><td style="text-align: right;"><strong>1,487［617–3,610］</strong></td></tr><tr class="even"><td><em>合并对照：明确欲望＋明确交往</em></td><td style="text-align: right;"><em>95／88</em></td><td style="text-align: right;"><em>3,791［1,346–8,564］</em></td><td style="text-align: right;"><em>6.50［6.10–7.20］</em></td><td style="text-align: right;"><em>6.51</em></td><td style="text-align: right;"><em>1,530［444–3,398］</em></td></tr></tbody></table></div><p><em>* 主线明确交往组仅含 18 部动画、17 个独立系列，低于预设的 20 个独立系列建模门槛，因此只保留描述统计，不单独拟合调整模型。</em></p><figure class="article-figure"><img src="/yuri-classification-archive/assets/articles/bangumi-relationship-collections-ratings/01_four_tier_distributions.png?v=630b5690fd43" alt="主线女女恋爱明确度四档的 Bangumi 收藏规模与评分分布" loading="lazy"><figcaption>图 1：主样本 719 部四档的收藏总数（对数刻度）与原始评分分布。浅色圆点为单部作品，粗横线为四分位区间，实心圆点为中位数；评分侧同时标出各档评分人数中位数与四分位区间。<a href="/yuri-classification-archive/assets/articles/bangumi-relationship-collections-ratings/01_four_tier_distributions.png?v=630b5690fd43" download>下载原图</a></figcaption></figure><p>把两张面板并排读，可以看到三个关键现象：</p><ol type="1"><li><strong>收藏规模的四档中位数并没有按明确度单调升降，组内跨度横跨三个数量级。</strong> 主线无女女恋爱（3,792）、潜在恋爱（4,023）与明确欲望（3,668）的中位数几乎落在同一水平；明确交往组的中位数表面较高（5,896），但只有 18 部、17 个系列，其四分位区间［1,989–11,164］完全落在潜在恋爱组［1,662–11,122］内部，也与无恋爱组［1,771–8,129］大面积重合。同时，档案内体量最大的头部作品主要分布在前三档，例如无恋爱组的<a href="/yuri-classification-archive/works/bocchi_the_rock_tv_2022/">《孤独摇滚！》</a>（75,699）、<a href="/yuri-classification-archive/works/k_on_tv_2009/">《轻音少女》</a>（60,504），潜在恋爱组的<a href="/yuri-classification-archive/works/mahou_shoujo_madoka_magica_tv_2011/">《魔法少女小圆》</a>（70,486）、<a href="/yuri-classification-archive/works/hibike_euphonium_tv_2015/">《吹响吧！上低音号》</a>（42,344），以及明确欲望组的<a href="/yuri-classification-archive/works/girls_band_cry_tv_2024/">《少女乐队的呐喊》</a>（47,210）、<a href="/yuri-classification-archive/works/kobayashi_san_chi_no_maid_dragon_tv_2017/">《小林家的龙女仆》</a>（46,541）和<a href="/yuri-classification-archive/works/chou_kaguya_hime_web_film_2026/">《超时空辉夜姬！》</a>（42,377）；明确交往组收藏最高的是<a href="/yuri-classification-archive/works/kamiina_botan_tv_2026/">《上伊那牡丹，酒醉身姿似百合花般》</a>（21,322）。</li><li><strong>原始评分在「潜在恋爱」与「明确欲望」之间下移约 0.30 分，但各档内部仍有大片重叠。</strong> 主线无女女恋爱与潜在恋爱的中位数同为 <strong>6.80</strong>，明确欲望与明确交往的中位数同为 <strong>6.50</strong>。看高分段分布，无恋爱组（464 部）中有 99 部达到 7.5 分及以上（21.3%，含 28 部 8.0 分及以上，如<a href="/yuri-classification-archive/works/nichijou_tv_2011/">《日常》</a> 8.5、《孤独摇滚！》8.4），潜在恋爱组（160 部）中有 29 部达到 7.5 分及以上（18.1%，含 11 部 8.0 分及以上，如<a href="/yuri-classification-archive/works/liz_to_aoi_tori_movie_2018/">《莉兹与青鸟》</a> 8.6、《魔法少女小圆》8.6），明确欲望组（77 部）中有 12 部达到 7.5 分及以上（15.6%，含<a href="/yuri-classification-archive/works/mahou_shoujo_madoka_magica_rebellion_movie_2013/">《剧场版 魔法少女小圆 [新篇] 叛逆的物语》</a> 8.6、<a href="/yuri-classification-archive/works/shoujo_kakumei_utena_adolescence_movie_1999/">《少女革命 思春期默示录》</a> 8.2 和《超时空辉夜姬！》8.1），但 6.0 分以下也占 23.4%（18 部）。明确交往组（18 部）的分布更收窄：最高分为<a href="/yuri-classification-archive/works/sono_hanabira_ni_kuchizuke_wo_anata_to_koibito_tsunagi_ova_2010/">《亲吻那片花瓣「恋人的羁绊」》</a>（7.4）、<a href="/yuri-classification-archive/works/watanare_next_shine_tv_2026/">《我们不可能成为恋人！绝对不行。 (※似乎可行？) 〜再次闪耀！〜》</a>（7.3）和《上伊那牡丹》（7.2），尚无 7.5 分及以上条目，均值（6.44）同时受<a href="/yuri-classification-archive/works/sasayaku_you_ni_koi_wo_utau_tv_2024/">《恋语轻唱》</a>（4.1）和<a href="/yuri-classification-archive/works/gundam_witch_from_mercury_season_2_tv_2023/">《机动战士高达 水星的魔女 第二季》</a>（5.3）两部明显低分条目拉低。</li><li><strong>四档的评分人数都以千人级为主，但极小样本条目并非均匀分布。</strong> 四档的评分人数中位数分别为 <strong>1,491、1,361、1,400、2,197</strong>，整体样本量充足；但评分人数少于 50 人的 <strong>17 部</strong><!-- -->主样本作品中，有 10 部落在潜在恋爱组（含仅 1 人打分的<a href="/yuri-classification-archive/works/imprisoned_xii_web_2025/">《Imprisoned XII》</a>）、4 部落在明确欲望组（如 11 人打分 4.7 分的<a href="/yuri-classification-archive/works/bousei_no_volicia_dai_ni_shou_gunjou_movie_2025/">《忘星的瓦利西亚 第二章：群青》</a>和 27 人打分 4.4 分的<a href="/yuri-classification-archive/works/chou_kidou_densetsu_dinagiga_ova_1998/">《超机动传说 Dinagiga》</a>），主线无女女恋爱组仅 3 部，明确交往组为 0 部。这提示评分比较必须做人数门槛复核。</li></ol><h2 id="调整发行年代与形式后收藏比例跨过-1评分仅留轻微负差">调整发行年代与形式后：收藏比例跨过 1，评分仅留轻微负差</h2><p>直接对比原始均值容易把<strong>发行年代</strong><!-- -->和<strong>发行形式</strong><!-- -->的构成差异误读成关系本身的影响。在主样本 719 部中，主线无女女恋爱组有 <strong>87%</strong>（405／464）发行于 2010 年代及之后，2000 年前仅占 1%（6 部），OVA／特别篇占 12%（57 部）；而明确欲望与明确交往合并组（95 部）中，2010 年前发行的早期作品占 <strong>32%</strong>（30／95，其中 2000 年前占 9 部），OVA／特别篇占 17%（16 部）。与此同时，Bangumi 上 2000 年前作品的 <code>1 + 收藏总数</code> 几何均值仅约 <strong>528</strong>（2010 与 2020 年代均在 <strong>4,200</strong> 以上），OVA／特别篇几何均值约 <strong>1,499</strong>（电视动画约 <strong>4,722</strong>）；评分方面，剧场动画均分（<strong>7.16</strong>）明显高于电视动画（<strong>6.64</strong>）和 OVA／特别篇（<strong>6.66</strong>），2000 年代作品均分（<strong>6.97</strong>）也高于 2020 年代（<strong>6.52</strong>）。</p><p>由于主线明确交往组仅含 17 个独立系列，不足 20 个独立系列的预设建模门槛，本文按预设方案将主线明确欲望（77 部）与主线明确交往（18 部）合并为<strong>明确恋爱合并组</strong>（<strong>95 部、88 个独立系列</strong>），主要对照主线无女女恋爱组，并另列对主线潜在恋爱组的差异（同时附潜在恋爱对无恋爱组的对照）。分别对 <code>log(1 + 收藏总数)</code> 和原始评分拟合逐作等权线性模型，调整年代（2000 年前、2000 年代、2010 年代、2020 年代）与形式（电视、剧场、OVA／特别篇、网络／其他），以所属系列为单位整组有放回重抽样 2,000 次，取第 2.5 和 97.5 百分位作为 95% 区间。<strong>合并组的结果只适用于明确欲望与明确交往这一整体，不能拆回宣称其中某一个子档位单独成立。</strong></p><figure class="article-figure"><img src="/yuri-classification-archive/assets/articles/bangumi-relationship-collections-ratings/02_adjusted_differences.png?v=c39c0511652c" alt="调整发行年代与形式后的组间差异与敏感性复核" loading="lazy"><figcaption>图 2：控制发行年代与形式后的组间差异与预设敏感性复核。上方为 <code>1 + 收藏总数</code> 的调整后几何均值比（对数刻度，虚线 1.0× 为无差异），下方为原始评分的调整后分差（虚线 0 为无差异），横线为整系列重抽样 2,000 次得到的 95% 区间。<a href="/yuri-classification-archive/assets/articles/bangumi-relationship-collections-ratings/02_adjusted_differences.png?v=c39c0511652c" download>下载原图</a></figcaption></figure><h3 id="1-收藏标注总数扣除年代与形式后从略低翻到略高但区间始终跨越-100">1. 收藏标注总数：扣除年代与形式后从「略低」翻到「略高」，但区间始终跨越 1.00×</h3><div class="table-scroll"><table><thead><tr class="header"><th>分析口径</th><th style="text-align: right;">纳入样本（作品／系列）</th><th style="text-align: right;">合并组 对 主线无女女恋爱</th><th style="text-align: right;">合并组 对 主线潜在恋爱</th><th style="text-align: right;">潜在恋爱 对 主线无女女恋爱</th></tr></thead><tbody><tr class="odd"><td><strong>主样本（主线关系）</strong></td><td style="text-align: right;"><strong>719／463</strong></td><td style="text-align: right;"><strong>1.16×［0.84× 至 1.53×］</strong></td><td style="text-align: right;"><strong>1.22×［0.85× 至 1.69×］</strong></td><td style="text-align: right;">0.95×［0.73× 至 1.27×］</td></tr><tr class="even"><td>复核：全档案对照范围</td><td style="text-align: right;">823／550</td><td style="text-align: right;">1.13×［0.86× 至 1.50×］</td><td style="text-align: right;">1.22×［0.89× 至 1.71×］</td><td style="text-align: right;">0.93×［0.71× 至 1.20×］</td></tr><tr class="odd"><td>复核：主样本排除夏季 18 部</td><td style="text-align: right;">704／451</td><td style="text-align: right;">1.16×［0.83× 至 1.54×］</td><td style="text-align: right;">1.22×［0.85× 至 1.70×］</td><td style="text-align: right;">0.94×［0.71× 至 1.24×］</td></tr><tr class="even"><td>复核：全档案排除夏季 18 部</td><td style="text-align: right;">805／536</td><td style="text-align: right;">1.13×［0.84× 至 1.50×］</td><td style="text-align: right;">1.22×［0.89× 至 1.71×］</td><td style="text-align: right;">0.92×［0.69× 至 1.21×］</td></tr></tbody></table></div><p><em>注：表中数值为 <code>1 + 收藏总数</code> 的调整后几何均值比及整系列重抽样 95% 区间；收藏分析不按打分人数剔除小规模条目。合并组在 719 与 823 口径下为 95 部／88 系列，排除夏季 18 部后为 93 部／86 系列。</em></p><p>这组数字最有意思的地方在于<strong>未调整与调整后的方向反转</strong>：</p><ul><li>不做任何控制时，明确合并组相对主线无女女恋爱组的 <code>1 + 收藏总数</code> 原始几何均值比为 <strong>0.89×</strong>（看起来少了约一成）。但正如前文所见，合并组里早期年代与 OVA／特别篇占比明显更高，把这部分构成差异扣除之后，调整后几何均值比立刻翻过 1，升至 <strong>1.16×</strong>［0.84× 至 1.53×］；对照主线潜在恋爱组也从原始 0.98× 升至 <strong>1.22×</strong>［0.85× 至 1.69×］。</li><li>不过，点估计虽然略高于 1，全部四个口径下的 95% 区间都宽泛跨越 <strong>1.00×</strong>（从约 0.83× 到约 1.54× 或 1.71×）。这意味着在当前档案的系列数量与体量离散度下，数据既<strong>不支持</strong>「明确写女女恋爱会让作品在 Bangumi 更冷门」的判断，也<strong>不足以确立</strong><!-- -->明确恋爱组拥有稳定的收藏规模优势。</li><li>排除 2026 年 10 月按排名筛入的夏季 18 部后，结果几乎毫无变化（1.16× 对 1.16×，全档案 1.13× 对 1.13×），说明这批夏季选片并没有扭曲收藏规模的组间比较。</li></ul><h3 id="2-bangumi-原始评分主样本略低-024-分但范围扩展或提高打分门槛后区间跨过零">2. Bangumi 原始评分：主样本略低 0.24 分，但范围扩展或提高打分门槛后区间跨过零</h3><div class="table-scroll"><table><thead><tr class="header"><th>分析口径</th><th style="text-align: right;">纳入样本（作品／系列）</th><th style="text-align: right;">合并组（作品／系列）</th><th style="text-align: right;">合并组 对 主线无女女恋爱</th><th style="text-align: right;">合并组 对 主线潜在恋爱</th><th style="text-align: right;">潜在恋爱 对 主线无女女恋爱</th></tr></thead><tbody><tr class="odd"><td><strong>主样本（主线关系）</strong></td><td style="text-align: right;"><strong>719／463</strong></td><td style="text-align: right;">95／88</td><td style="text-align: right;"><strong>−0.24［−0.46 至 −0.02］</strong></td><td style="text-align: right;">−0.18［−0.42 至 +0.04］</td><td style="text-align: right;">−0.06［−0.25 至 +0.11］</td></tr><tr class="even"><td>复核：主样本排除夏季 18 部</td><td style="text-align: right;">704／451</td><td style="text-align: right;">93／86</td><td style="text-align: right;"><strong>−0.24［−0.46 至 −0.02］</strong></td><td style="text-align: right;">−0.17［−0.40 至 +0.07］</td><td style="text-align: right;">−0.07［−0.27 至 +0.09］</td></tr><tr class="odd"><td>复核：全档案对照范围</td><td style="text-align: right;">823／550</td><td style="text-align: right;">95／88</td><td style="text-align: right;">−0.19［−0.41 至 +0.01］</td><td style="text-align: right;">−0.18［−0.41 至 +0.05］</td><td style="text-align: right;">−0.01［−0.20 至 +0.15］</td></tr><tr class="even"><td>复核：全档案排除夏季 18 部</td><td style="text-align: right;">805／536</td><td style="text-align: right;">93／86</td><td style="text-align: right;">−0.19［−0.41 至 +0.03］</td><td style="text-align: right;">−0.16［−0.38 至 +0.06］</td><td style="text-align: right;">−0.03［−0.22 至 +0.14］</td></tr><tr class="odd"><td>复核：主样本至少 50 人打分</td><td style="text-align: right;">702／448</td><td style="text-align: right;">91／84</td><td style="text-align: right;">−0.21［−0.42 至 −0.001］</td><td style="text-align: right;">−0.17［−0.41 至 +0.05］</td><td style="text-align: right;">−0.03［−0.21 至 +0.14］</td></tr><tr class="even"><td>复核：主样本至少 100 人打分</td><td style="text-align: right;">691／438</td><td style="text-align: right;">87／80</td><td style="text-align: right;">−0.19［−0.40 至 +0.02］</td><td style="text-align: right;">−0.15［−0.38 至 +0.08］</td><td style="text-align: right;">−0.03［−0.21 至 +0.13］</td></tr><tr class="odd"><td>复核：全档案至少 50 人打分</td><td style="text-align: right;">802／531</td><td style="text-align: right;">91／84</td><td style="text-align: right;">−0.17［−0.38 至 +0.04］</td><td style="text-align: right;">−0.17［−0.39 至 +0.05］</td><td style="text-align: right;">+0.01［−0.16 至 +0.17］</td></tr><tr class="even"><td>复核：全档案至少 100 人打分</td><td style="text-align: right;">787／518</td><td style="text-align: right;">87／80</td><td style="text-align: right;">−0.14［−0.37 至 +0.06］</td><td style="text-align: right;">−0.15［−0.38 至 +0.08］</td><td style="text-align: right;">+0.01［−0.18 至 +0.17］</td></tr><tr class="odd"><td>复核：主样本排夏季且 ≥50 人</td><td style="text-align: right;">688／437</td><td style="text-align: right;">89／82</td><td style="text-align: right;">−0.21［−0.43 至 +0.01］</td><td style="text-align: right;">−0.16［−0.39 至 +0.07］</td><td style="text-align: right;">−0.05［−0.23 至 +0.12］</td></tr><tr class="even"><td>复核：主样本排夏季且 ≥100 人</td><td style="text-align: right;">678／428</td><td style="text-align: right;">85／78</td><td style="text-align: right;">−0.18［−0.41 至 +0.04］</td><td style="text-align: right;">−0.13［−0.39 至 +0.10］</td><td style="text-align: right;">−0.05［−0.23 至 +0.13］</td></tr></tbody></table></div><p><em>注：表中数值为调整发行年代与形式后的 Bangumi 原始分差（分）及整系列重抽样 95% 区间。各口径下主样本中主线无女女恋爱组依次为 464／297、456／290、461／294、456／290、453／287、449／284（作品／系列），全档案对应为 568／385、557／376、561／378、552／371；主线潜在恋爱组在全量、排夏季、≥50、≥100、排夏季且≥50、排夏季且≥100 口径下依次为 160／126、155／121、150／117、148／115、146／113、144／111。</em></p><p>把十行评分复核放在一起看，结论的分寸非常清楚：</p><ol type="1"><li><strong>方向一致为轻度偏低，但量级只有约 0.14 至 0.24 分。</strong> 在 10 分制、各档四分位区间宽达 0.6 至 1.2 分的评分体系里，约五分之一分的均值差属于温和差距，远不足以把两类作品分成「高分区」与「低分区」。</li><li><strong>主样本的 95% 区间刚低于零，但在预设复核下并不稳固。</strong> 排除夏季 18 部不会改变主样本结果（仍为 <strong>−0.24 分</strong>［−0.46 至 −0.02］）；但两项独立的稳健性检验都会让差距收窄并触及或跨过零：一是纳入 104 部非主线女女关系作品后的 <strong>823 部全档案</strong>（<strong>−0.19 分</strong>［−0.41 至 +0.01］），原因是主样本对照组原本集中了一批口碑较高的日常、音乐与校园女性群像主线作品，而补入的 104 部非主线作品评分中位数仅 6.50，拉平了对照组基线；二是剔除极小样本后的<strong>至少 50 人</strong>（<strong>−0.21 分</strong>［−0.42 至 −0.001］）与<strong>至少 100 人打分</strong><!-- -->门槛（<strong>−0.19 分</strong>［−0.40 至 +0.02］），原因是明确欲望组有若干低分小规模条目在门槛上被滤出，使该组均分从 6.53 升至 6.60（≥50 人）与 6.65（≥100 人）。</li><li><strong>主线潜在恋爱与主线无女女恋爱之间几乎没有评分差。</strong> 在全部十种口径下，潜在恋爱组对无恋爱组的调整分差都在 <strong>−0.07 至 +0.01 分</strong><!-- -->之间，95% 区间高度对称地跨过零；明确合并组对潜在恋爱组的调整分差在 <strong>−0.18 至 −0.13 分</strong><!-- -->之间，同样全部跨过零。</li></ol><h2 id="这些结果应该怎样读不能推出什么">这些结果应该怎样读，不能推出什么</h2><p>把这篇分析与<a href="/yuri-classification-archive/articles/anime-label-divergence/">四平台数据库专题</a>及<a href="/yuri-classification-archive/articles/kitsu-anime-audience/">Kitsu 完播受众专题</a>并置，可以看到不同站内信号各自回答的问题完全不同：</p><ul><li><strong>标签浓度回答「站内用户愿不愿意标成百合」</strong>：在 Bangumi，主线恋爱越明确，「百合」标签占五种收藏状态的比例越高。</li><li><strong>完播性别构成回答「哪类观众更容易看完」</strong>：在 Kitsu，主线跨入明确欲望与明确交往会明显拉高女性完播占比。</li><li><strong>收藏总数与原始评分回答「在档案内，条目体量与站内均分是否随明确度拉开」</strong>：在 Bangumi，收藏规模跨度极大、扣除年代与形式后并没有稳固的档位差；原始评分在主线范围内存在约 −0.24 分的轻度负差，但在扩展至全档案或过滤百人以下小样本条目后区间跨过零。</li></ul><p>因此，读这组数据时需要守住五条边界：</p><ol type="1"><li><strong>快照日期与档案收口日期存在两个月时间差。</strong> 两项 Bangumi 指标全部来自北京时间 <strong>2026 年 8 月 5 日</strong><!-- -->的同一份官方归档，而 823 部完整档案的范围冻结于 <strong>2026 年 10 月 10 日</strong>（含 10 月 8 至 10 日陆续补入的 18 部 2026 年夏季作品）。这 18 部夏季作品在归档中登记的首播日期为 2026 年 7 月 1 日至 7 月 12 日，因此在 8 月 5 日快照时正处于开播约一个月、尚未完结的状态；其他在 8 月 5 日之后才完结的跨季作品同样反映的是快照当时的阶段性收藏与评分，而非完结后的稳定值。</li><li><strong>排除夏季 18 部的复核只检验这一批次的选片影响。</strong> 2026 年 10 月补录夏季作品时使用了站内排名筛选门槛（要求排名优于核对当日的参照作品），因此有必要检验这 18 部（其中 15 部在主样本、3 部在非主线组）是否拉偏了主结论。复核显示排除后收藏比与评分差均基本不变；但这只证明这 18 部没有左右结果，不代表更早历史档案不存在收录选择效应。</li><li><strong>结论严格限于本档案内部关联，不能外推为全体动画总体或因果结论。</strong> 本档案的 823 部作品源自跨平台百合检索与人工范围审阅，并非全体日本动画的随机抽样；即便在同一档案中，不同年代、制作规格、改编来源与题材分布也远不止年代和形式两个变量可以穷尽。这里的调整模型只能说明「在控制发行年代与形式后，档案内各组是否仍保留差异」，不能推断「把某部作品改成明确恋爱就会增减多少收藏或多少分」，也不能推断 Bangumi 用户整体对某类关系的态度偏好。</li><li><strong>明确交往组的 18 部／17 个系列暂不能单独得出调整结论。</strong> 17 个独立系列低于 20 系列门槛，且该组高度受少数高关注或低分个体影响；正文和图表中所有调整估计均只属于「明确欲望与明确交往合并组」这一整体，不得拆分套用到主线明确交往单组。</li><li><strong>不把站内评分或收藏总数当成推荐顺序。</strong> 找明确恋爱、找未确认张力、还是找非恋爱女性群像，分别对应不同的阅读需求；选片仍应回到具体作品的关系记录、叙事位置、双方面回应状态和正篇内容边界。</li></ol><h2 id="统计口径与可复算材料">统计口径与可复算材料</h2><ul><li><strong>数据来源与日期</strong>：收藏标注总数（想看、看过、在看、搁置、抛弃五项之和）、原始评分与评分人数（1 至 10 分各档人数之和）均取自北京时间 <strong>2026 年 8 月 5 日</strong><!-- -->生成的 Bangumi 官方归档，按精确条目 ID 对齐截至 <strong>2026 年 10 月 10 日</strong><!-- -->定稿的 823 部完整档案（823／823 全匹配，零缺失）；18 部夏季批次依据更新日志 2026 年 10 月 8 至 10 日记录对账。</li><li><strong>分组与模型设定</strong>：主线恋爱明确度仅在已确认的女女关系且处于叙事主线的记录中取最高一档；年代分为 2000 年前、2000 年代、2010 年代、2020 年代四档，形式分为电视（含电视短篇）、剧场（含剧场 OVA）、OVA／特别篇、网络／其他（含网络动画、网络电影与音乐动画）四档。所有描述统计与线性模型均逐作等权，以所属系列为单位整组有放回重抽样 2,000 次，取第 2.5 和 97.5 百分位作 95% 区间；任一比较组不足 20 个独立系列或对比在重抽样中不可估计时不报告调整区间。</li><li><strong>配套核对表</strong>：<a href="/yuri-classification-archive/data/articles/bangumi-relationship-collections-ratings.csv" download>下载 823 部逐作核对表 CSV</a></li></ul>
+
+      <aside class="article-license"><strong>署名与许可</strong><p>本文署名为 Jarrett Ye，采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a> 许可。</p></aside>
+    </div>
+  </div>
+</article>
+
+<section class="feedback-section article-feedback">
+  <div>
+    <p class="eyebrow">ARTICLE FEEDBACK</p>
+    <h2>讨论或指出复核线索</h2>
+    <p>欢迎就统计口径、版本对应或具体作品记录留下反馈。</p>
+  </div>
+  <div class="giscus"></div>
+<div class="giscus-config"
+        hidden
+        data-repo="L-M-Sherlock/yuri-classification-archive"
+        data-repo-id="R_kgDOTo1RzA"
+        data-category="Announcements"
+        data-category-id="DIC_kwDOTo1RzM4DCXAh"
+        data-mapping="specific"
+        data-term="article:bangumi-relationship-collections-ratings"
+        data-strict="1"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="top"
+        data-lang="zh-CN"
+        data-loading="lazy"
+        aria-hidden="true"></div>
+</section>
+
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p>分类是面向具体查询的检索工具，不是替作品关系作终审判决。</p>
+      <p class="footer-ai-note">本站使用以 OpenAI Codex 为主的生成式 AI 辅助研究、写作与站点开发；人工审阅未覆盖全部作品报告。<a href="/yuri-classification-archive/about/#AI使用说明">查看 AI 使用说明</a></p>
+      <p>© 2026 Jarrett Ye · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC-SA 4.0</a> · <a href="https://github.com/L-M-Sherlock/yuri-classification-archive" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> · <a href="/yuri-classification-archive/about/#使用边界">使用边界</a></p>
+    </div>
+  </footer>
+  <script>window.SITE_CONFIG = {basePath: "/yuri-classification-archive"};</script>
+  <script src="/yuri-classification-archive/assets/site.js?v=2d6f0c857965" defer></script>
+<script src="/yuri-classification-archive/assets/article.js?v=960db8a82584" defer></script>
+</body>
+</html>
